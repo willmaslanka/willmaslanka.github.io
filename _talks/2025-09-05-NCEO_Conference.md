@@ -4,7 +4,7 @@ collection: talks
 type: "Presentation"
 permalink: /talks/2025-09-05-NCEO-Conference
 venue: "NCEO Staff Conference 2025"
-date: 2025-05-27
+date: 2025-09-05
 location: "Online"
 ---
 
