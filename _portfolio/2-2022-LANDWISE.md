@@ -35,7 +35,7 @@ The majority of my research focused on the manipulation of Radar backscatter obs
 
 As part of this research, a relative Surface Soil Moisture timeseries was created for the Thames Valley, at multiple spatial resolutions (1000m, 500m, 250m, and 100m), between October 2015 and September 2021, [Available here](https://doi.org/10.5285/b23d63d1-dcc5-4c49-a6b5-67154f3739b7).
 
-In additon to this dataset, a novel monthly backscatter normalisation methodology was developed, for use with Sentinel-1, [as discussed here](http://willmaslanka.github.io/files/TGRS-60-4410613-2022.pdf). This novel monthly backscatter normalisation methodology was presented at [EGU General Assembly 2022](https://meetingorganizer.copernicus.org/EGU22/EGU22-9798.html).
+In additon to this dataset, a novel monthly backscatter normalisation methodology was developed, for use with Sentinel-1, [as discussed here](https://ieeexplore.ieee.org/document/9775145). This novel monthly backscatter normalisation methodology was presented at [EGU General Assembly 2022](https://meetingorganizer.copernicus.org/EGU22/EGU22-9798.html).
 
 My research also focused on the development of both ground-based and UAV-based Radar backscatter remote sensing equipment, in order to generate high-resolution backscatter observations for ground-based fieldwork campaigns. My involvement included creating analysis scripts for both the ground-based and UAV-based observations, laboratory calibrations, and field-testing of equipment.
 
